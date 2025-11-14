@@ -1,0 +1,23 @@
+{
+  "short_name": "AutoPhoto IA",
+  "name": "AutoPhoto IA - Editor de Fotos com IA",
+  "description": "An AI-powered photo editing application that automatically removes backgrounds, enhances quality, restores old photos, and allows for background swapping with a futuristic user interface.",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0A74FF",
+  "background_color": "#000000"
+}
